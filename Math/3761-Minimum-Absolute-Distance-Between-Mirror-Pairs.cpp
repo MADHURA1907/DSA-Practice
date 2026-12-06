@@ -1,3 +1,5 @@
+#include <bits/stdc++.h>
+using namespace std;
 
 class Solution {
 public:
@@ -23,3 +25,11 @@ public:
         return ans == INT_MAX ? -1 : ans;
     }
 };
+
+int main() {
+    Solution solution;
+    vector<int> nums = {123, 321, 456, 654, 789};
+    int result = solution.minMirrorPairDistance(nums);
+    cout << "Minimum Absolute Distance Between Mirror Pairs: " << result << endl;
+    return 0;
+}
