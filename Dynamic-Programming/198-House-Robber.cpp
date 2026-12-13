@@ -64,6 +64,7 @@ public:
 int main()
 {
     Solution s;
-    cout << s.rob({2,7,9,3,1}) << endl;
+    vector<int>nums={1,2,3,1};
+    cout << s.rob(nums) << endl;
     return 0;
 }
