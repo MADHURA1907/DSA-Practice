@@ -14,6 +14,7 @@ public:
 int main()
 {
     Solution s;
-    cout<<s.smallestRangeI({1}, 0)<<endl;
+    vector<int> nums = {1, 3, 6};
+    cout<<s.smallestRangeI(nums, 3)<<endl;
     return 0;
 }
